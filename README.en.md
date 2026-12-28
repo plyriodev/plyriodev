@@ -4,8 +4,8 @@
 
 I'm a **Systems Analysis and Development** student, passionate about software development and technology. I'm looking for **internship or entry-level opportunities** in tech to apply my programming and problem-solving skills and contribute to innovative projects.
 
-📍 **Vila Velha - ES, Brazil**  
-📧 **Contact:** pedrolyrio@ucl.br
+📍 **Viana - ES, Brazil**  
+📧 **Contact:** plyriodev@gmail.com
 
 ---
 
