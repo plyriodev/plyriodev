@@ -1,16 +1,36 @@
-## Hi there 👋
+# Olá! Eu sou o Pedro Henrique Lyrio Gonçalves 👋
 
-<!--
-**plyriodev/plyriodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*[English version (README.en.md)](README.en.md)*
 
-Here are some ideas to get you started:
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por desenvolvimento de software e tecnologia. Busco oportunidades de **estágio ou primeiro emprego** na área para aplicar meus conhecimentos em programação, resolução de problemas e contribuir para projetos inovadores.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 **Vila Velha - ES, Brasil**  
+📧 **Contato:** pedrolyrio@ucl.br
+
+---
+
+## 🛠️ Habilidades e Competências
+
+### Front-end
+- HTML5 & CSS3
+- Bootstrap & SASS
+- JavaScript
+- React
+
+### Back-end
+- Node.js (Express, Axios)
+
+### Ferramentas & Versionamento
+- Git & GitHub
+
+---
+
+## 🎓 Formação Acadêmica
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**  
+  *Faculdade Estácio de Sá - Vila Velha* | `01/2022 - 06/2024`
+
+- **Formação Inicial e Continuada em Programação Web**  
+  *Instituto Federal do Espírito Santo - IFES* | `08/2023 - 04/2024`
+  - Programação básica de aplicativos Web - Front-end
+  - Programação com JavaScript e o Framework Node.js - Back-end
