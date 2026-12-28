@@ -4,8 +4,8 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por desenvolvimento de software e tecnologia. Busco oportunidades de **estágio ou primeiro emprego** na área para aplicar meus conhecimentos em programação, resolução de problemas e contribuir para projetos inovadores.
 
-📍 **Vila Velha - ES, Brasil**  
-📧 **Contato:** pedrolyrio@ucl.br
+📍 **Viana - ES, Brasil**  
+📧 **Contato:** plyriodev@gmail.com
 
 ---
 
